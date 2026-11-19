@@ -54,6 +54,7 @@ class Move(Node):
 
         index = msg.xindex
         pinky = msg.xpinky
+        thumb = msg.xthumb
 
         linear = 0.0
         angular = 0.0
@@ -69,12 +70,13 @@ class Move(Node):
             command = 'RIGHT'
 
         # COME: index right of pinky
-        elif index - pinky > 0.15:
+        elif index - pinky > 0.08:
             linear = self.forward_speed
             command = 'COME'
 
         # FAR: index left of pinky
-        elif pinky - index > 0.15:
+        # elif pinky - index > 0.08:
+        elif thumb - index > 0.08:
             linear = -self.forward_speed
             command = 'FAR'
 

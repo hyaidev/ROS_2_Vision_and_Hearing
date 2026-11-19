@@ -59,10 +59,15 @@ class Hands(Node):
                 self.mp_hands.HandLandmark.PINKY_TIP
             ]
 
+            thumb_tip = landmarks[
+                self.mp_hands.HandLandmark.THUMB_TIP
+            ]
+
             hand_msg = Hand()
             hand_msg.xindex = float(index_tip.x)
             hand_msg.xpinky = float(pinky_tip.x)
-
+            hand_msg.xthumb = float(thumb_tip.x)
+            
             self.publisher_.publish(hand_msg)
 
     def destroy_node(self):
