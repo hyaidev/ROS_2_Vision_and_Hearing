@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>aisd_hearing</name>
+  <version>0.0.0</version>
+  <description>ROS 2 hearing and speaking assignment</description>
+  <maintainer email="student@example.com">Student</maintainer>
+  <license>TODO: No license</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>aisd_msgs</depend>
+  <depend>ament_index_python</depend>
+  <depend>python3-pyaudio</depend>
+  <depend>portaudio19-dev</depend>
+  <depend>python3-pip</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
