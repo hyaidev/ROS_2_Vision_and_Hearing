@@ -6,6 +6,9 @@
 
 This project integrates computer vision, robot motion control, speech recognition, speech synthesis and generative AI using ROS 2 Humble. Assignment 2 provides MediaPipe hand gesture recognition and motion control. Assignment 3 extends the system with microphone input, Whisper speech recognition and spoken responses. An optional Ollama voice assistant generates answers using a local language model.
 
+## Demo Video
+https://youtu.be/fxwxrD9fG1s
+
 ## Features
 
 - Hand gesture recognition and robot motion control (Assignment 2).
